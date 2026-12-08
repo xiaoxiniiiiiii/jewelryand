@@ -1,6 +1,6 @@
 # Ningke Living
 
-React + Vite home furnishings storefront preview for 宁珂.
+React + Vite home furnishings storefront preview for GLOTOP PTE. LTD..
 
 ## Start locally
 
@@ -13,7 +13,9 @@ Open `/admin` for the local preview management screen. Its orders and payment li
 
 ## Store details
 
-- Company: 宁珂
-- Email: maoyi@outlook.com
-- Address: Room 902, 9/F, Max Share Centre, 371 King's Road, North Point, Hong Kong
+- Company: GLOTOP PTE. LTD.
+- Email: yipingstore@outlook.com
+- Address: 3 GAMBAS CRESCENT, #04-01, NORDCOM ONE, SINGAPORE 757088
 - The business registration number and telephone number were not provided and need verification before public launch.
+
+- Phone: (+1)2176456119
